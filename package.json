@@ -1,0 +1,50 @@
+{
+  "name": "lampyris",
+  "version": "0.1.0",
+  "description": "Tableau blanc infini collaboratif, 100% pair-à-pair (WebRTC + CRDT), sans serveur central.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Aurélien Held (AH-Shayva) <https://github.com/Shayva>",
+  "homepage": "https://github.com/Shayva/lampyris#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shayva/lampyris.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Shayva/lampyris/issues"
+  },
+  "keywords": [
+    "whiteboard",
+    "collaboration",
+    "peer-to-peer",
+    "webrtc",
+    "crdt",
+    "yjs"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node launch.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "signaling": "PORT=4444 node node_modules/y-webrtc/bin/server.js",
+    "test": "npm run test:unit && npm run test:e2e",
+    "test:unit": "node --test",
+    "test:e2e": "node tests/smoke.mjs",
+    "format": "prettier --write \"src/**/*.js\" \"tests/**/*.mjs\" launch.mjs vite.config.js",
+    "format:check": "prettier --check \"src/**/*.js\" \"tests/**/*.mjs\" launch.mjs vite.config.js"
+  },
+  "dependencies": {
+    "qrcode-generator": "^2.0.4",
+    "y-indexeddb": "^9.0.12",
+    "y-webrtc": "^10.3.0",
+    "yjs": "^13.6.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.0",
+    "prettier": "^3.10.1",
+    "vite": "^6.0.0"
+  }
+}
