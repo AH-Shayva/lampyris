@@ -28,7 +28,7 @@ avec des données qui restent dans les navigateurs des participants.
 [Node.js](https://nodejs.org) 18 ou plus est requis.
 
 ```bash
-git clone https://github.com/Shayva/lampyris.git
+git clone https://github.com/AH-Shayva/lampyris.git
 cd lampyris
 npm install
 npm start

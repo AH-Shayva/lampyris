@@ -4,14 +4,14 @@
   "description": "Tableau blanc infini collaboratif, 100% pair-à-pair (WebRTC + CRDT), sans serveur central.",
   "type": "module",
   "license": "MIT",
-  "author": "Aurélien Held (AH-Shayva) <https://github.com/Shayva>",
-  "homepage": "https://github.com/Shayva/lampyris#readme",
+  "author": "Aurélien Held (AH-Shayva) <https://github.com/AH-Shayva>",
+  "homepage": "https://github.com/AH-Shayva/lampyris#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Shayva/lampyris.git"
+    "url": "git+https://github.com/AH-Shayva/lampyris.git"
   },
   "bugs": {
-    "url": "https://github.com/Shayva/lampyris/issues"
+    "url": "https://github.com/AH-Shayva/lampyris/issues"
   },
   "keywords": [
     "whiteboard",
