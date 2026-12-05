@@ -4,6 +4,10 @@ Un tableau blanc infini et collaboratif qui tourne dans le navigateur, sans comp
 
 Lampyris s'adresse à ceux qui veulent un outil qu'ils peuvent héberger eux-mêmes ou ouvrir en local, avec des données qui restent dans les navigateurs des participants.
 
+![Prise de note](docs/img/lampyris_2.png)
+![Logigramme](docs/img/lampyris_1.png)
+![Mode présentation](docs/img/lampyris_3.png)
+
 ## Fonctionnalités
 
 - Écrire des notes, du texte, des formes, des lignes et des flèches aimantées, dessiner à main levée, insérer des images et des icônes...
