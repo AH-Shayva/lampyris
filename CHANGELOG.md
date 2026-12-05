@@ -1,6 +1,6 @@
 # Changelog
 
-## [Non publié]
+## [0.1.0] - 2026-12-05
 
 ### Modifié
 - La touche Tab parcourt désormais les éléments du tableau (si le tableau est vide : elle masque les panneaux comme avant) ; F10 masque / affiche les panneaux.
